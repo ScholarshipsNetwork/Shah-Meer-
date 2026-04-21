@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scholarships Network</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #f4f7fb;
+      color: #333;
+    }
+
+    header {
+      background: #0a3d62;
+      color: white;
+      padding: 15px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      font-size: 24px;
+    }
+
+    nav a {
+      color: white;
+      margin-left: 20px;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1');
+      background-size: cover;
+      background-position: center;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .hero h2 {
+      font-size: 40px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      background: #1abc9c;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      text-decoration: none;
+    }
+
+    .container {
+      padding: 50px;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 28px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+
+    .card a {
+      color: #1abc9c;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    footer {
+      background: #0a3d62;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+    }
+
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Scholarships Network</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Scholarships</a>
+    <a href="#">Notes</a>
+    <a href="#">Past Papers</a>
+    <a href="#">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Find Your Dream Scholarship</h2>
+  <p>Latest scholarships, notes, and opportunities in one place</p>
+  <a href="#" class="btn">Explore Now</a>
+</section>
+
+<section class="container">
+  <h2 class="section-title">Latest Scholarships</h2>
+  <div class="cards">
+
+    <div class="card">
+      <h3>Turkey Scholarship 2026</h3>
+      <p>Fully funded scholarship for international students.</p>
+      <a href="#">Read More</a>
+    </div>
+
+    <div class="card">
+      <h3>Italy Government Scholarship</h3>
+      <p>Study in Italy with full financial support.</p>
+      <a href="#">Read More</a>
+    </div>
+
+    <div class="card">
+      <h3>HEC Scholarship Pakistan</h3>
+      <p>Opportunities for Pakistani students.</p>
+      <a href="#">Read More</a>
+    </div>
+
+  </div>
+</section>
+
+<section class="container">
+  <h2 class="section-title">Study Resources</h2>
+  <div class="cards">
+
+    <div class="card">
+      <h3>Class 12 Notes</h3>
+      <p>Download free notes for all subjects.</p>
+      <a href="#">Download</a>
+    </div>
+
+    <div class="card">
+      <h3>Past Papers</h3>
+      <p>Prepare with previous exam papers.</p>
+      <a href="#">View Papers</a>
+    </div>
+
+    <div class="card">
+      <h3>Entry Test Prep</h3>
+      <p>Guides for MDCAT and other tests.</p>
+      <a href="#">Start Learning</a>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Scholarships Network | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
